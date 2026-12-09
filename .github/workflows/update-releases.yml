@@ -74,7 +74,9 @@ jobs:
           name: Release v${{ steps.meta.outputs.VERSION }}
           body_path: release-notes.txt
           overwrite_files: true
-          files: ${{ steps.meta.outputs.ARTIFACT_PATH }}
+          files: |
+            ${{ steps.meta.outputs.ARTIFACT_PATH }}
+            CHANGELOG.md
 
       - name: Update firmware release metadata
         run: |
