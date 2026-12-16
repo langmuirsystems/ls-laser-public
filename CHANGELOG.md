@@ -1,0 +1,3 @@
+- Added support for selecting 1.5 kW and 2 kW laser systems.
+- Power settings now respect the selected laser system's maximum output.
+- Single pierce now uses the selected laser system's power rating.
